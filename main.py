@@ -2,6 +2,9 @@ import argparse
 
 from examples.sample_cases import CASES
 from groundedness import check_groundedness
+from groundedness.web import application
+
+app = application
 
 
 def main() -> None:

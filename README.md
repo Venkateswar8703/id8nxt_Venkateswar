@@ -11,6 +11,16 @@ python main.py
 python main.py --reference "Returns are free." --answer "Returns are not free."
 ```
 
+## Web demo
+
+Vercel serves the WSGI callable `main:app`. To preview locally, run the following command and open http://localhost:8000.
+
+```sh
+python -c "from wsgiref.simple_server import make_server; from main import app; make_server('127.0.0.1', 8000, app).serve_forever()"
+```
+
+The form sends both fields to the server. Use sample or public text for hosted demos.
+
 ## Installation and tests
 
 Only the tests require pytest. On Windows PowerShell use a virtual environment without activating it.
